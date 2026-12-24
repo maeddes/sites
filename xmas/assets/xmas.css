@@ -60,7 +60,9 @@ h1 {
 .voucher img { width: min(100%, 17rem); height: auto; display: block; }
 .item {
   margin: 0;
-  font-size: clamp(1.8rem, 9vw, 2.6rem);
+  font-size: clamp(1.3rem, 6.4vw, 2.3rem);
+  max-width: 100%;
+  overflow-wrap: anywhere;
   font-weight: 900; line-height: 1.1;
   color: var(--red);
   text-transform: uppercase;

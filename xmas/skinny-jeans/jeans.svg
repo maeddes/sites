@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Comic: Skinny Jeans">
+  <defs>
+    <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="2.4" fill="#ff6fae"/></pattern>
+    <clipPath id="disc"><circle cx="200" cy="200" r="194"/></clipPath>
+  </defs>
+  <circle cx="200" cy="200" r="194" fill="#ffd6e8" stroke="#111" stroke-width="6"/>
+  <g clip-path="url(#disc)">
+    <rect width="400" height="400" fill="url(#dots)" opacity=".55"/>
+    <polygon points="200.0,14.0 231.6,61.6 280.7,32.4 288.5,89.0 345.4,84.0 327.9,138.4 381.3,158.6 342.0,200.0 381.3,241.4 327.9,261.6 345.4,316.0 288.5,311.0 280.7,367.6 231.6,338.4 200.0,386.0 168.4,338.4 119.3,367.6 111.5,311.0 54.6,316.0 72.1,261.6 18.7,241.4 58.0,200.0 18.7,158.6 72.1,138.4 54.6,84.0 111.5,89.0 119.3,32.4 168.4,61.6" fill="#8ecae6" stroke="#111" stroke-width="6" stroke-linejoin="round"/>
+  </g>
+  <ellipse cx="205" cy="345" rx="120" ry="11" fill="#000" opacity=".25"/>
+  <g transform="rotate(4 200 200)">
+    <path d="M126 72H274L264 332H208L200 188L192 332H136Z" fill="#2f5fd0" stroke="#111" stroke-linejoin="round" stroke-linecap="round" stroke-width="6"/>
+    <path d="M200 100V188" fill="none" stroke="#111" stroke-width="4"/>
+    <path d="M136 98C150 150 175 165 200 168" fill="none" stroke="#ffd166" stroke-width="4" stroke-dasharray="7 6" stroke-linecap="round"/>
+    <path d="M264 98C250 150 225 165 200 168" fill="none" stroke="#ffd166" stroke-width="4" stroke-dasharray="7 6" stroke-linecap="round"/>
+    <path d="M138 312H190M210 312H262" stroke="#ffd166" stroke-width="4" stroke-dasharray="7 6" stroke-linecap="round"/>
+    <path d="M139 332L137 300H191L192 332ZM209 332L208 300H263L264 332Z" fill="#244bad" stroke="#111" stroke-linejoin="round" stroke-linecap="round" stroke-width="5"/>
+    <rect x="126" y="72" width="148" height="28" rx="4" fill="#234aa8" stroke="#111" stroke-linejoin="round" stroke-linecap="round" stroke-width="6"/>
+    <rect x="152" y="66" width="9" height="40" rx="3" fill="#1b3a8a" stroke="#111" stroke-width="3"/><rect x="239" y="66" width="9" height="40" rx="3" fill="#1b3a8a" stroke="#111" stroke-width="3"/>
+    <circle cx="200" cy="86" r="9" fill="#ffd166" stroke="#111" stroke-width="4"/>
+    <path d="M150 190L160 280M250 190L240 280" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".3"/>
+  </g>
+  <polygon points="60,278 66.16,293.84 82,300 66.16,306.16 60,322 53.84,306.16 38,300 53.84,293.84" fill="#fff" stroke="#111" stroke-width="3" stroke-linejoin="round"/><polygon points="352,102 357.04,114.96 370,120 357.04,125.04 352,138 346.96,125.04 334,120 346.96,114.96" fill="#fff" stroke="#111" stroke-width="3" stroke-linejoin="round"/><polygon points="325,48 328.36,56.64 337,60 328.36,63.36 325,72 321.64,63.36 313,60 321.64,56.64" fill="#fff" stroke="#111" stroke-width="3" stroke-linejoin="round"/><polygon points="48,136 51.92,146.08 62,150 51.92,153.92 48,164 44.08,153.92 34,150 44.08,146.08" fill="#fff" stroke="#111" stroke-width="3" stroke-linejoin="round"/>
+  <g transform="rotate(-12 80 80)">
+    <text x="26" y="96" font-family="Impact, 'Arial Black', sans-serif" font-size="46" fill="#fff" stroke="#111" stroke-width="9" paint-order="stroke" stroke-linejoin="round">SLIM!</text>
+  </g>
+</svg>
