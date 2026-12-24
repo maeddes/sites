@@ -1,0 +1,73 @@
+:root { --green: #0a2f22; --red: #c1121f; --gold: #ffd166; --cream: #fff8ec; }
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html, body { margin: 0; min-height: 100%; }
+body {
+  min-height: 100dvh;
+  background: radial-gradient(circle at 50% 0%, #1f6b4a, var(--green) 55%, #06180f);
+  background-attachment: fixed;
+  color: #fff;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  display: flex;
+  justify-content: center;
+}
+#fx { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0; }
+
+main {
+  position: relative; z-index: 1;
+  width: 100%; max-width: 30rem;
+  padding: 2rem 1.25rem calc(2.5rem + env(safe-area-inset-bottom));
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: 1.5rem; text-align: center;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(3rem, 16vw, 5.5rem);
+  line-height: 1.05;
+  animation: pop 3s ease-in-out infinite;
+}
+.shine {
+  background: linear-gradient(90deg, #fff, var(--gold), #ff4d5a, #fff);
+  background-size: 300% 100%;
+  -webkit-background-clip: text; background-clip: text;
+  -webkit-text-fill-color: transparent; color: transparent;
+  animation: shimmer 4s linear infinite;
+  filter: drop-shadow(0 0 14px rgba(255, 209, 102, .5));
+}
+
+/* voucher */
+.voucher {
+  width: 100%;
+  background: var(--cream);
+  color: #2b1a12;
+  border-radius: 1.25rem;
+  padding: .6rem;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, .55);
+}
+.voucher .inner {
+  border: 3px dashed var(--red);
+  border-radius: .9rem;
+  padding: 1.25rem 1rem 1.5rem;
+  display: flex; flex-direction: column; align-items: center; gap: .75rem;
+}
+.ribbon {
+  background: var(--red); color: #fff;
+  font-weight: 900; letter-spacing: .25em; text-transform: uppercase;
+  padding: .45rem 1.4rem; border-radius: .4rem;
+  box-shadow: 0 3px 0 rgba(0, 0, 0, .25);
+}
+.about { margin: 0; font-size: 1.1rem; font-style: italic; opacity: .75; }
+.voucher img { width: min(100%, 17rem); height: auto; display: block; }
+.item {
+  margin: 0;
+  font-size: clamp(1.8rem, 9vw, 2.6rem);
+  font-weight: 900; line-height: 1.1;
+  color: var(--red);
+  text-transform: uppercase;
+  transform: rotate(-2deg);
+  text-shadow: 2px 2px 0 var(--gold);
+}
+
+@keyframes shimmer { to { background-position: -300% 0; } }
+@keyframes pop { 50% { transform: scale(1.04) rotate(-1deg); } }
+@media (prefers-reduced-motion: reduce) { h1, .shine { animation: none; } }
